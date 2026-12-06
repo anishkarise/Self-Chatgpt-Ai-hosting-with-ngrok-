@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+.vscode/
+.idea/
+*.swp
+# Local database & runtime artifacts
+*.db
+index_rendered.html
+ngrok.exe
+ngrok.yml
+*.log

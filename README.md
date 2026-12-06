@@ -1,8 +1,8 @@
-# 🤖 Self ChatGPT
+#  Self ChatGPT
 
 A personal AI chatbot hosting solution that allows you to run Llama 3.2 and other open-source models locally with zero cost.
 
-## ✨ Features
+##  Features
 
 - **Zero Budget** - Everything runs for free on your local machine
 - **Local Privacy** - No data leaves your computer
@@ -11,13 +11,13 @@ A personal AI chatbot hosting solution that allows you to run Llama 3.2 and othe
 - **Chat History** - Persistent conversations with SQLite
 - **Easy Deployment** - One-click setup via ngrok for public access
 
-## 📋 Prerequisites
+##  Prerequisites
 
 1. **Python 3.9+** - Download from [python.org](https://python.org)
 2. **Ollama** - Install from [ollama.ai](https://ollama.ai)
 3. **(Optional)** Ngrok token for public access - Get free at [ngrok.com/signup](https://ngrok.com/signup)
 
-## 🚀 Quick Start (Windows)
+## Quick Start (Windows)
 
 ### Option 1: Using the Batch Script (Recommended)
 
@@ -52,7 +52,7 @@ ollama serve
 python app.py
 ```
 
-## 🌐 Public Access via Ngrok
+##  Public Access via Ngrok
 
 To share your chatbot with anyone on the internet:
 
@@ -64,7 +64,7 @@ ngrok http 8080
 # Share it with anyone!
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 pesonal_ai_goat/
@@ -80,7 +80,7 @@ pesonal_ai_goat/
 └── chat_history.db    # SQLite database (auto-created)
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 Copy `.env.example` to `.env` and customize:
 
@@ -100,7 +100,7 @@ TEMPERATURE=0.7
 NGROK_AUTH_TOKEN=your_token_here
 ```
 
-## 🤖 Available Models
+##  Available Models
 
 Run these commands to pull different models:
 
@@ -117,7 +117,7 @@ ollama pull mistral:7b
 ollama pull llama3.1:8b
 ```
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
@@ -131,7 +131,7 @@ ollama pull llama3.1:8b
 | `/api/history/{id}` | GET | Get chat history |
 | `/docs` | GET | Swagger API documentation |
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Test the API with curl
@@ -141,7 +141,7 @@ curl http://localhost:8080/api/chat/q/Hello%20how%20are%20you?
 # {"response": "I'm doing great! How can I help you today?", ...}
 ```
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Ollama Not Connecting
 ```bash
@@ -171,7 +171,7 @@ set OLLAMA_CPU=true
 ollama serve
 ```
 
-## 💻 Hardware Requirements
+##  Hardware Requirements
 
 | Component | Minimum | Recommended |
 |-----------|---------|-------------|
@@ -180,11 +180,11 @@ ollama serve
 | **CPU** | i5 / Ryzen 5 | i7 / Ryzen 7 |
 | **Storage** | 5 GB free | 20 GB free |
 
-## 📜 License
+##  License
 
 MIT License - Feel free to use, modify, and distribute!
 
-## 🙏 Credits
+##  Credits
 
 - [Ollama](https://ollama.ai) - Local LLM runner
 - [FastAPI](https://fastapi.tiangolo.com) - Modern Python web framework
